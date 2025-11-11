@@ -1,0 +1,13 @@
+[package]
+name = "syncvault"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+sha2 = "0.10"                 # for file hashing
+walkdir = "2.5"               # for recursive directory traversal
+uuid = { version = "1.7", features = ["v4"] }  # for generating version IDs
+anyhow = "1.0"                # for ergonomic error handling
